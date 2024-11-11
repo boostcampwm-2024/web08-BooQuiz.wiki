@@ -12,23 +12,6 @@
 * [week2-day3]()
 * [week2-day4]()
 * [week3-day1]()
-* [week3-day2]()
-* [week3-day3]()
-* [week3-day4]()
-* [week4-day1]()
-* [week4-day2]()
-* [week4-day3]()
-* [week4-day4]()
-* [week5-day1]()
-* [week5-day2]()
-* [week5-day3]()
-* [week5-day4]()
-* [week6-day1]()
-* [week6-day2]()
-* [week6-day3]()
-* [week6-day4]()
-
-
 
 ## 회고
 
