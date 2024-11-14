@@ -18,13 +18,13 @@
 ## 팀원 소개
 # 강준현
 
-[[J004_강준현](https://www.notion.so/J004_-d90b153743d4477994c6db130bdba322?pvs=21)](https://www.notion.so/J004_-d90b153743d4477994c6db130bdba322?pvs=21) 
+[J004_강준현](https://www.notion.so/J004_-d90b153743d4477994c6db130bdba322?pvs=21) 
 
 [[그룹 프로젝트 개인 목표](https://www.notion.so/ad2eeac5699643c18aa257ed18a264f0?pvs=21)](https://www.notion.so/ad2eeac5699643c18aa257ed18a264f0?pvs=21)
 
 # 김현우
 
-[[J074_김현우](https://www.notion.so/J074_-3ce9e06d3c4c4ca892bb01b79d2bb18a?pvs=21)](https://www.notion.so/J074_-3ce9e06d3c4c4ca892bb01b79d2bb18a?pvs=21) 
+[J074_김현우](https://www.notion.so/J074_-3ce9e06d3c4c4ca892bb01b79d2bb18a?pvs=21)](https://www.notion.so/J074_-3ce9e06d3c4c4ca892bb01b79d2bb18a?pvs=21) 
 
 [[그룹 프로젝트 개인 목표](https://www.notion.so/133f1897cdf580b0abc8c950daac3967?pvs=21)](https://www.notion.so/133f1897cdf580b0abc8c950daac3967?pvs=21)
 
