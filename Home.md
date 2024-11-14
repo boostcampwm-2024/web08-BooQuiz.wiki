@@ -18,9 +18,7 @@
 ## 팀원 소개
 # 강준현
 
-[J004_강준현](https://www.notion.so/J004_-d90b153743d4477994c6db130bdba322?pvs=21) 
-
-[[그룹 프로젝트 개인 목표](https://www.notion.so/ad2eeac5699643c18aa257ed18a264f0?pvs=21)](https://www.notion.so/ad2eeac5699643c18aa257ed18a264f0?pvs=21)
+[[J004_강준현 개인 목표](https://www.notion.so/ad2eeac5699643c18aa257ed18a264f0?pvs=21)](https://www.notion.so/ad2eeac5699643c18aa257ed18a264f0?pvs=21)
 
 # 김현우
 
