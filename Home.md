@@ -1,5 +1,5 @@
 # BooQuiz?
-[팀 노션](https://jacky0831.notion.site/BooQuiz-127f1897cdf5809c8a44d54384683bc6?pvs=4) | [백로그]() | [그라운드 룰]() | [개발 위키]()
+[팀 노션](https://jacky0831.notion.site/BooQuiz-127f1897cdf5809c8a44d54384683bc6?pvs=4) | [백로그]() | [그라운드 룰](https://jacky0831.notion.site/Ground-Rule-12cf1897cdf580abbe04ea4ca0533681?pvs=4) | [개발 위키](https://jacky0831.notion.site/12cf1897cdf58093bf0afe75f24401d7?pvs=4)
 
 ## 목차
 
