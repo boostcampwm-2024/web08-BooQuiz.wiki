@@ -12,6 +12,8 @@
 * [2주차 day4](https://jacky0831.notion.site/w2-day4-137f1897cdf5807cad38f6ba94f88253?pvs=4)
 * [3주차 day1](https://jacky0831.notion.site/w3-day1-13bf1897cdf580c09140d350bb81d6c8?pvs=4)
 * [3주차 day2](https://jacky0831.notion.site/w3-day2-73bf9f3d4c874795a8c3fc73533140f7?pvs=4)
+* [3주차 day3](https://jacky0831.notion.site/w3-day3-aa8884493e6e4be4a3d627c42e8bbd3c?pvs=4)
+* [3주차 day4](https://jacky0831.notion.site/w3-day4-1abd81f58658492a8363faa9d14806cb?pvs=4)
 
 ## 회고
 
