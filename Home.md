@@ -17,7 +17,7 @@
 
 ### 🎯 입장 코드를 통한 간편한 퀴즈 참여
 
-https://github.com/user-attachments/assets/a1fa1ac7-f521-41a1-b9a8-446271286662
+![](https://github.com/user-attachments/assets/a1fa1ac7-f521-41a1-b9a8-446271286662)
 
 ### ⚡ 300명 이상 동시 접속 지원
 
